@@ -35,7 +35,7 @@ tasks: List[Task] = [
 
 @app.get("/api/health")
 def health():
-    return {"status": "ok"}
+    return {"status": "ok", "version": "v2"}
 
 
 @app.get("/api/tasks", response_model=List[Task])
